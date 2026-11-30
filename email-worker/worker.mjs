@@ -2,6 +2,8 @@ import { buildDigest } from "./digest.mjs";
 
 const CONFIRMATION_TTL = 24 * 60 * 60 * 1000;
 const REQUEST_INTERVAL = 15 * 60 * 1000;
+const MAX_RELAY_BODY_LENGTH = 120000;
+const MAX_EMAIL_HTML_BYTES = 90000;
 const EMAIL = /^[a-z0-9.!#$%&'*+\/=?^_~-]+@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i;
 const TOKEN = /^[a-f0-9]{64}$/;
 const GMAIL_RELAY = /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/;
@@ -26,22 +28,20 @@ function mailConfigured(env) {
   return GMAIL_RELAY.test(env.GMAIL_RELAY_URL || "") && TOKEN.test(env.GMAIL_RELAY_SECRET || "");
 }
 
-async function sendEmail(env, email, subject, text, idempotencyKey) {
+async function sendEmail(env, email, { subject, text, htmlBody }, idempotencyKey) {
   if (!mailConfigured(env)) throw new Error("Mail sender is not configured");
   const requestId = toHex(new Uint8Array(await crypto.subtle.digest(
     "SHA-256", new TextEncoder().encode(idempotencyKey),
   )));
   const signal = AbortSignal.timeout(20000);
+  const payload = { key: env.GMAIL_RELAY_SECRET, requestId, email, subject, text };
+  const htmlPayload = htmlBody && new TextEncoder().encode(htmlBody).length <= MAX_EMAIL_HTML_BYTES
+    ? JSON.stringify({ ...payload, htmlBody })
+    : "";
   let response = await fetch(env.GMAIL_RELAY_URL, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      key: env.GMAIL_RELAY_SECRET,
-      requestId,
-      email,
-      subject,
-      text,
-    }),
+    body: htmlPayload && htmlPayload.length <= MAX_RELAY_BODY_LENGTH ? htmlPayload : JSON.stringify(payload),
     redirect: "manual",
     signal,
   }).catch(() => { throw new MailRelayError("Gmail relay request failed"); });
@@ -76,9 +76,10 @@ async function requestChange(env, action, email, now) {
     ).bind(email, token, now, email, now - REQUEST_INTERVAL, now - REQUEST_INTERVAL, now - REQUEST_INTERVAL).first();
     if (!pending) return;
     const link = emailLink(env.SITE_URL, action, pending.token);
-    await sendEmail(env, email, "재개봉 알리미 이메일 등록 확인",
-      "아래 링크를 열고 등록을 확인해 주세요. 링크는 24시간 동안 유효해요.\n\n" + link,
-      "registration/" + pending.token);
+    await sendEmail(env, email, {
+      subject: "재개봉 알리미 이메일 등록 확인",
+      text: "아래 링크를 열고 등록을 확인해 주세요. 링크는 24시간 동안 유효해요.\n\n" + link,
+    }, "registration/" + pending.token);
     await env.DB.prepare("UPDATE pending_subscriptions SET mail_sent = 1 WHERE token = ?")
       .bind(pending.token).run();
     return;
@@ -90,9 +91,10 @@ async function requestChange(env, action, email, now) {
   ).bind(now, email, now - REQUEST_INTERVAL).first();
   if (!subscription) return;
   const link = emailLink(env.SITE_URL, action, subscription.unsubscribe_token);
-  await sendEmail(env, email, "재개봉 알리미 이메일 삭제 확인",
-    "아래 링크를 열고 이메일 주소 삭제를 확인해 주세요.\n\n" + link,
-    "removal/" + subscription.unsubscribe_token + "/" + now);
+  await sendEmail(env, email, {
+    subject: "재개봉 알리미 이메일 삭제 확인",
+    text: "아래 링크를 열고 이메일 주소 삭제를 확인해 주세요.\n\n" + link,
+  }, "removal/" + subscription.unsubscribe_token + "/" + now);
 }
 
 async function confirmChange(env, action, token, now) {
@@ -187,7 +189,7 @@ async function sendWeeklyDigest(time, env) {
     for (const { email, unsubscribe_token: token } of batch) {
       try {
         const link = emailLink(env.SITE_URL, "unsubscribe", token);
-        await sendEmail(env, email, digest.subject, digest.text + "\n\n이메일 주소 삭제\n" + link,
+        await sendEmail(env, email, digest.message(link),
           "weekly/" + digest.week + "/" + token);
         await env.DB.prepare(
           "UPDATE subscribers SET last_digest_week = ? WHERE unsubscribe_token = ? AND last_digest_week < ?",

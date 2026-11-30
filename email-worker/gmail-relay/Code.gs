@@ -35,7 +35,9 @@ function doPost(event) {
     if (!HEX_SHA256.test(data.requestId || "") ||
         typeof data.email !== "string" || data.email.length > 254 || !SINGLE_EMAIL.test(data.email) ||
         typeof data.subject !== "string" || !data.subject || data.subject.length > 180 || /[\r\n]/.test(data.subject) ||
-        typeof data.text !== "string" || !data.text || data.text.length > 100000) {
+        typeof data.text !== "string" || !data.text || data.text.length > 100000 ||
+        (data.htmlBody !== undefined &&
+          (typeof data.htmlBody !== "string" || !data.htmlBody || data.htmlBody.length > 100000))) {
       return response(false);
     }
 
@@ -55,7 +57,9 @@ function doPost(event) {
         }
         properties.setProperty("deliveryCleanup", String(now));
       }
-      MailApp.sendEmail({ to: data.email, subject: data.subject, body: data.text, name: "재개봉 알리미" });
+      const message = { to: data.email, subject: data.subject, body: data.text, name: "재개봉 알리미" };
+      if (data.htmlBody) message.htmlBody = data.htmlBody;
+      MailApp.sendEmail(message);
       properties.setProperty(deliveryKey, String(now));
       return response(true);
     } finally {
