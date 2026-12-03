@@ -6,7 +6,15 @@
 <description>지금 극장에서 다시 만날 수 있는 재개봉 영화를 매일 자동으로 찾아 알려드려요.</description>
 <language>ko</language>
 <atom:link href="https://rage147-owo.github.io/MovieReRelease/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:34:33 +0900</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:33:39 +0900</lastBuildDate>
+<item>
+<title>극장판 마법소녀 마도카 마기카(신편): 반역의 이야기</title>
+<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=1850597&amp;qvt=0&amp;query=%EA%B7%B9%EC%9E%A5%ED%8C%90%20%EB%A7%88%EB%B2%95%EC%86%8C%EB%85%80%20%EB%A7%88%EB%8F%84%EC%B9%B4%20%EB%A7%88%EA%B8%B0%EC%B9%B4%28%EC%8B%A0%ED%8E%B8%29%3A%20%EB%B0%98%EC%97%AD%EC%9D%98%20%EC%9D%B4%EC%95%BC%EA%B8%B0</link>
+<guid isPermaLink="false">naver_os:1850597</guid>
+<pubDate>Fri, 04 Dec 2026 06:33:39 +0900</pubDate>
+<description>애니메이션 · 117분 · 재개봉 2026.12.09</description>
+<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20180221_142%2F1519195288748BCg1T_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
+</item>
 <item>
 <title>쉘부르의 우산</title>
 <link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=1748312&amp;qvt=0&amp;query=%EC%89%98%EB%B6%80%EB%A5%B4%EC%9D%98%20%EC%9A%B0%EC%82%B0</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 19 Aug 2026 09:00:00 +0900</pubDate>
 <description>애니메이션 · 94분 · 재개봉 2026.08.19</description>
 <enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260723_280%2F1784794597413lbHhq_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
-</item>
-<item>
-<title>몽상가들</title>
-<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=1775451&amp;qvt=0&amp;query=%EB%AA%BD%EC%83%81%EA%B0%80%EB%93%A4</link>
-<guid isPermaLink="false">naver_os:1775451</guid>
-<pubDate>Wed, 12 Aug 2026 09:00:00 +0900</pubDate>
-<description>드라마 · 114분 · 재개봉 2026.08.12</description>
-<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260731_120%2F1785482235785sEiNj_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
