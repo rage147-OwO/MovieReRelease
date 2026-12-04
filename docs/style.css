@@ -1,13 +1,14 @@
 :root {
-  --bg: #0b0d12;
-  --surface: #151823;
-  --surface-2: #1c2030;
-  --border: #262b3d;
-  --text: #e8eaf0;
-  --text-sub: #9aa1b5;
-  --accent: #f6b23c;
-  --accent-deep: #e08c1a;
-  --radius: 14px;
+  color-scheme: dark;
+  --bg: var(--oracle-screen, #090a0b);
+  --surface: var(--oracle-panel, #111315);
+  --surface-2: var(--oracle-panel-raised, #1b1f23);
+  --border: var(--oracle-rule, #525961);
+  --text: var(--oracle-text, #e5e7e9);
+  --text-sub: var(--oracle-dim, #b2b8bf);
+  --accent: var(--text);
+  --accent-deep: var(--text-sub);
+  --radius: 2px;
 }
 
 * { box-sizing: border-box; }
@@ -16,8 +17,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
-    "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+  font-family: var(--oracle-mono, "Cascadia Mono", "D2Coding", Consolas, "Malgun Gothic", monospace);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
@@ -30,17 +30,14 @@ body {
 
 /* ---------- header ---------- */
 .site-header {
-  padding: 44px 0 8px;
-  background:
-    radial-gradient(60% 120% at 50% 0%, rgba(246, 178, 60, 0.10), transparent 70%),
-    var(--bg);
+  padding: clamp(15px, 3.25vw, 43px) 0 16px;
 }
 .site-header h1 {
   margin: 0;
-  font-size: 1.8rem;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.2rem, 3vw, 1.55rem);
+  line-height: 1.35;
 }
-.site-header .logo { margin-right: 2px; }
+.site-header .wrap { padding-bottom: 18px; border-bottom: 1px dashed var(--border); }
 .tagline {
   margin: 6px 0 0;
   color: var(--text-sub);
@@ -61,7 +58,7 @@ body {
   display: inline-flex;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   padding: 4px;
 }
 .tab {
@@ -72,13 +69,13 @@ body {
   font: inherit;
   font-weight: 600;
   padding: 8px 18px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   cursor: pointer;
   transition: color 0.15s, background 0.15s;
 }
 .tab.active {
   background: var(--accent);
-  color: #17130a;
+  color: var(--bg);
 }
 
 .controls-right {
@@ -99,7 +96,7 @@ body {
   background: var(--surface);
   color: var(--text);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: var(--radius);
   padding: 6px 10px;
   font: inherit;
   font-size: 0.85rem;
@@ -138,7 +135,7 @@ body {
   transition: transform 0.15s, background 0.15s;
 }
 .toggle input:checked + .track {
-  background: rgba(246, 178, 60, 0.25);
+  background: rgba(229, 231, 233, 0.2);
   border-color: var(--accent-deep);
 }
 .toggle input:checked + .track::after {
@@ -171,10 +168,10 @@ body {
   text-decoration: none;
   color: inherit;
   cursor: pointer;
-  transition: transform 0.15s, border-color 0.15s;
+  transition: background-color 0.15s, border-color 0.15s;
 }
 .card:hover, .card:focus-visible {
-  transform: translateY(-4px);
+  background-color: var(--surface-2);
   border-color: var(--accent-deep);
 }
 .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -203,8 +200,8 @@ body {
   position: absolute;
   top: 8px;
   left: 8px;
-  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
-  color: #17130a;
+  background: var(--accent);
+  color: var(--bg);
   font-size: 0.72rem;
   font-weight: 800;
   padding: 3px 8px;
@@ -215,7 +212,7 @@ body {
   position: absolute;
   top: 8px;
   right: 8px;
-  background: rgba(11, 13, 18, 0.82);
+  background: rgba(9, 10, 11, 0.85);
   color: var(--text);
   font-size: 0.72rem;
   font-weight: 700;
@@ -272,8 +269,8 @@ body {
 }
 .badge-myregion {
   color: var(--accent);
-  background: rgba(246, 178, 60, 0.14);
-  border-color: rgba(246, 178, 60, 0.35);
+  background: var(--surface-2);
+  border-color: var(--border);
 }
 
 .empty {
@@ -395,7 +392,7 @@ body {
 .date-tab-num { font-size: 0.88rem; font-weight: 700; }
 .date-tab-day { font-size: 0.68rem; }
 .date-tab.active {
-  background: rgba(246, 178, 60, 0.14);
+  background: var(--surface-2);
   border-color: var(--accent);
   color: var(--accent);
 }
@@ -474,8 +471,8 @@ body {
   font-size: 0.66rem;
   font-weight: 700;
   color: var(--accent);
-  background: rgba(246, 178, 60, 0.14);
-  border: 1px solid rgba(246, 178, 60, 0.35);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   border-radius: 4px;
   padding: 1px 5px;
   vertical-align: middle;
@@ -497,8 +494,8 @@ body {
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--accent);
-  background: rgba(246, 178, 60, 0.12);
-  border: 1px solid rgba(246, 178, 60, 0.3);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   border-radius: 5px;
   padding: 2px 7px;
 }
@@ -557,8 +554,8 @@ body {
 .notify-badge {
   font-size: 0.68rem;
   font-weight: 700;
-  color: #17130a;
-  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  color: var(--bg);
+  background: var(--accent);
   border-radius: 999px;
   padding: 2px 8px;
 }
