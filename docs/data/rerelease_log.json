@@ -1,5 +1,16 @@
 [
   {
+    "naver_os": "9373218",
+    "title": "프랑켄슈타인",
+    "detected_at": "2026-12-10T06:33:52+09:00",
+    "link": "https://search.naver.com/search.naver?where=nexearch&sm=tab_etc&pkid=68&os=9373218&qvt=0&query=%EC%98%81%ED%99%94%20%ED%94%84%EB%9E%91%EC%BC%84%EC%8A%88%ED%83%80%EC%9D%B8",
+    "genre": "공연실황",
+    "runtime": "130분",
+    "release_raw": "2026.12.30.",
+    "original_open_date": null,
+    "poster": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261208_81%2F1796714386702iPlnW_PNG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+  },
+  {
     "naver_os": "1850597",
     "title": "극장판 마법소녀 마도카 마기카(신편): 반역의 이야기",
     "detected_at": "2026-12-04T06:33:39+09:00",
