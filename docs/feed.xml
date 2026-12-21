@@ -6,7 +6,15 @@
 <description>지금 극장에서 다시 만날 수 있는 재개봉 영화를 매일 자동으로 찾아 알려드려요.</description>
 <language>ko</language>
 <atom:link href="https://rage147-owo.github.io/MovieReRelease/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 06:28:27 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:27:25 +0900</lastBuildDate>
+<item>
+<title>너의 이름은.</title>
+<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=3591801&amp;qvt=0&amp;query=%EB%84%88%EC%9D%98%20%EC%9D%B4%EB%A6%84%EC%9D%80.</link>
+<guid isPermaLink="false">naver_os:3591801</guid>
+<pubDate>Tue, 22 Dec 2026 06:27:25 +0900</pubDate>
+<description>애니메이션 · 107분 · 재개봉 2027.01.04</description>
+<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20241022_290%2F1729582471679JP86C_PNG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
+</item>
 <item>
 <title>프랑켄슈타인</title>
 <link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=9373218&amp;qvt=0&amp;query=%EC%98%81%ED%99%94%20%ED%94%84%EB%9E%91%EC%BC%84%EC%8A%88%ED%83%80%EC%9D%B8</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 26 Aug 2026 09:00:00 +0900</pubDate>
 <description>애니메이션 · 100분 · 재개봉 2026.08.26</description>
 <enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260806_179%2F1786004399882gSKRY_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
-</item>
-<item>
-<title>델마</title>
-<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=6214989&amp;qvt=0&amp;query=%EC%98%81%ED%99%94%20%EB%8D%B8%EB%A7%88</link>
-<guid isPermaLink="false">naver_os:6214989</guid>
-<pubDate>Wed, 26 Aug 2026 09:00:00 +0900</pubDate>
-<description>멜로/로맨스 · 116분 · 재개봉 2026.08.26</description>
-<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20180723_230%2F1532320488247MAjJ5_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
