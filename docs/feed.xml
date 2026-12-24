@@ -6,7 +6,15 @@
 <description>지금 극장에서 다시 만날 수 있는 재개봉 영화를 매일 자동으로 찾아 알려드려요.</description>
 <language>ko</language>
 <atom:link href="https://rage147-owo.github.io/MovieReRelease/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 06:27:25 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:26:24 +0900</lastBuildDate>
+<item>
+<title>장미의 이름</title>
+<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=1748462&amp;qvt=0&amp;query=%EC%98%81%ED%99%94%20%EC%9E%A5%EB%AF%B8%EC%9D%98%20%EC%9D%B4%EB%A6%84</link>
+<guid isPermaLink="false">naver_os:1748462</guid>
+<pubDate>Fri, 25 Dec 2026 06:26:24 +0900</pubDate>
+<description>드라마 · 132분 · 재개봉 2027.01.20</description>
+<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261224_49%2F1798074685120R5R7n_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
+</item>
 <item>
 <title>너의 이름은.</title>
 <link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=3591801&amp;qvt=0&amp;query=%EB%84%88%EC%9D%98%20%EC%9D%B4%EB%A6%84%EC%9D%80.</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 26 Aug 2026 09:00:00 +0900</pubDate>
 <description>애니메이션 · 155분 · 재개봉 2026.08.26</description>
 <enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20250822_188%2F1755830748444J7mqt_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
-</item>
-<item>
-<title>파라노만</title>
-<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=1820848&amp;qvt=0&amp;query=%ED%8C%8C%EB%9D%BC%EB%85%B8%EB%A7%8C</link>
-<guid isPermaLink="false">naver_os:1820848</guid>
-<pubDate>Wed, 26 Aug 2026 09:00:00 +0900</pubDate>
-<description>애니메이션 · 100분 · 재개봉 2026.08.26</description>
-<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260806_179%2F1786004399882gSKRY_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

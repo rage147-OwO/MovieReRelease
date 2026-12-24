@@ -1,5 +1,16 @@
 [
   {
+    "naver_os": "1748462",
+    "title": "장미의 이름",
+    "detected_at": "2026-12-25T06:26:24+09:00",
+    "link": "https://search.naver.com/search.naver?where=nexearch&sm=tab_etc&pkid=68&os=1748462&qvt=0&query=%EC%98%81%ED%99%94%20%EC%9E%A5%EB%AF%B8%EC%9D%98%20%EC%9D%B4%EB%A6%84",
+    "genre": "드라마",
+    "runtime": "132분",
+    "release_raw": "2027.01.20.",
+    "original_open_date": null,
+    "poster": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261224_49%2F1798074685120R5R7n_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+  },
+  {
     "naver_os": "3591801",
     "title": "너의 이름은.",
     "detected_at": "2026-12-22T06:27:25+09:00",
