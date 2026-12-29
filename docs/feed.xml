@@ -6,7 +6,15 @@
 <description>지금 극장에서 다시 만날 수 있는 재개봉 영화를 매일 자동으로 찾아 알려드려요.</description>
 <language>ko</language>
 <atom:link href="https://rage147-owo.github.io/MovieReRelease/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 06:24:35 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:25:32 +0900</lastBuildDate>
+<item>
+<title>귀를 기울이면</title>
+<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=1761992&amp;qvt=0&amp;query=%EC%98%81%ED%99%94%20%EA%B7%80%EB%A5%BC%20%EA%B8%B0%EC%9A%B8%EC%9D%B4%EB%A9%B4</link>
+<guid isPermaLink="false">naver_os:1761992</guid>
+<pubDate>Wed, 30 Dec 2026 06:25:32 +0900</pubDate>
+<description>애니메이션 · 109분 · 재개봉 2027.02.10</description>
+<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20111222_142%2F1324490958843Pmmz4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
+</item>
 <item>
 <title>극장판 진격의 거인 2기: 각성의 포효</title>
 <link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=6682924&amp;qvt=0&amp;query=%EA%B7%B9%EC%9E%A5%ED%8C%90%20%EC%A7%84%EA%B2%A9%EC%9D%98%20%EA%B1%B0%EC%9D%B8%202%EA%B8%B0%3A%20%EA%B0%81%EC%84%B1%EC%9D%98%20%ED%8F%AC%ED%9A%A8</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 16 Sep 2026 09:00:00 +0900</pubDate>
 <description>애니메이션 · 99분 · 재개봉 2026.09.16</description>
 <enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260804_295%2F1785828037782HdbE3_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
-</item>
-<item>
-<title>핵소 고지</title>
-<link>https://search.naver.com/search.naver?where=nexearch&amp;sm=tab_etc&amp;pkid=68&amp;os=2954017&amp;qvt=0&amp;query=%ED%95%B5%EC%86%8C%20%EA%B3%A0%EC%A7%80</link>
-<guid isPermaLink="false">naver_os:2954017</guid>
-<pubDate>Wed, 02 Sep 2026 09:00:00 +0900</pubDate>
-<description>드라마 · 139분 · 재개봉 2026.09.02</description>
-<enclosure url="https://search.pstatic.net/common?type=o&amp;size=304x456&amp;quality=100&amp;direct=true&amp;src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260803_142%2F1785747641950rxsfh_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
